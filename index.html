@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Duke College Inc. — Education & Services</title>
-    <link rel="stylesheet" href="styles.css?v=speaking-courses" />
+    <link rel="stylesheet" href="styles.css?v=related-websites" />
   </head>
   <body>
     <div class="topbar">
@@ -2488,10 +2488,27 @@
 
     <footer>
       <div class="container">
-        © <span id="y"></span>
-        <span data-i18n="footer.copy"
-          >Duke College And Business Technology · All rights reserved</span
-        >
+        <nav class="footer-related" aria-labelledby="footer-related-title">
+          <h2 id="footer-related-title" data-i18n="footer.related.title">相关网站</h2>
+          <ul class="footer-related-links">
+            <li>
+              <a href="https://www.dedu-services.com/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="footer.related.dongan">东安教育服务</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="http://mississauga.readingtown.com/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="footer.related.readingtown">Reading Town</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <p class="footer-copy">
+          © <span id="y"></span>
+          <span data-i18n="footer.copy">Duke College And Business Technology · All rights reserved</span>
+        </p>
       </div>
     </footer>
 
@@ -2507,7 +2524,7 @@
       </div>
     </div>
 
-    <script src="script.js?v=speaking-courses" defer></script>
+    <script src="script.js?v=related-websites" defer></script>
     <!-- Online test: Supabase client (CDN) + quiz logic -->
     <script
       src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"

@@ -171,6 +171,10 @@
     .qr-code { width: 220px !important; height: 220px !important; margin: 20px auto; object-fit: contain; }
 /* ---- Footer ---- */
     footer { padding: 36px 0; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+    .footer-related h2 { margin: 0 0 10px; color: var(--fg); font-size: 16px; }
+    .footer-related-links { display: flex; flex-wrap: wrap; gap: 10px 24px; margin: 0 0 20px; padding: 0; list-style: none; }
+    .footer-related-links a { display: inline-flex; align-items: center; gap: 6px; }
+    .footer-copy { margin: 0; }
 /* ---- Responsive breakpoints: tablet (≤1000px) and mobile (≤767px).
        ≤767px swaps the nav for the hamburger drop-down menu. ---- */
     @media (min-width: 768px) { .menu { display: flex !important; } }

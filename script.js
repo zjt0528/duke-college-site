@@ -618,6 +618,9 @@ function closeModal(event) {
       "downloads.title": "Downloads",
       "downloads.sample": "Sample Schedule.pdf",
       "downloads.guardian": "Guardian Services Guide.pdf",
+      "footer.related.title": "Related Websites",
+      "footer.related.dongan": "Dong An Educational Services",
+      "footer.related.readingtown": "Reading Town",
       "footer.copy":
         "Duke College And Business Technology · All rights reserved",
       "topbar.contact":
@@ -1104,6 +1107,9 @@ function closeModal(event) {
       "downloads.title": "下载",
       "downloads.sample": "课表示例.pdf",
       "downloads.guardian": "监护服务手册.pdf",
+      "footer.related.title": "相关网站",
+      "footer.related.dongan": "东安教育服务",
+      "footer.related.readingtown": "Reading Town",
       "footer.copy":
         "Duke College And Business Technology · All rights reserved",
       "topbar.contact":
