@@ -555,9 +555,9 @@ function closeModal(event) {
       "svc.other.title": "Other Tests",
       "svc.other.desc":
         "Custom test prep for additional English proficiency exams on request.",
-      "life.event1.title": "Public Speaking Awards Phase",
+      "life.event1.title": "2026 Fall Duke Children's Chinese–English Book Reports & Public Speaking",
       "life.event1.desc":
-        "Student recognition ceremony celebrating outstanding presentations and speaking achievements throughout the year.",
+        "Students share their reading achievements through Chinese and English book reports and public speaking.",
       "about.cert": "Duke College ESL learning ability certification (Canada)",
       "about.highlights.title": "Highlights",
       "about.highlights.li1":
@@ -566,7 +566,7 @@ function closeModal(event) {
         "High-school academic support: credit improvement / condensed subject tutoring",
       "about.highlights.li3":
         "Competitions & interest training: math contests / music lessons / robotics",
-      "life.event1.imgAlt": "Public Speaking Awards",
+      "life.event1.imgAlt": "Group photo from the 2026 Fall Duke Children's Chinese–English Book Reports & Public Speaking event",
       "life.event2.title": "Public Speaking Excellent Student",
       "life.event2.desc":
         "Highlighting top performers in our public speaking program who demonstrate exceptional confidence and clarity.",
@@ -1056,9 +1056,9 @@ function closeModal(event) {
       "svc.duolingo.desc": "精简的Duolingo考题训练与自适应练习，快速提升。",
       "svc.other.title": "Other Tests",
       "svc.other.desc": "可按需定制其他英语能力考试的备考服务。",
-      "life.event1.title": "公共演讲颁奖阶段",
-      "life.event1.desc": "表彰优秀演讲与口语能力的学生颁奖典礼。",
-      "life.event1.imgAlt": "公共演讲颁奖",
+      "life.event1.title": "2026秋季杜克少儿中英文读书报告暨公共演讲",
+      "life.event1.desc": "学生通过中英文读书报告与公共演讲，展示阅读成果与自信表达。",
+      "life.event1.imgAlt": "2026秋季杜克少儿中英文读书报告暨公共演讲活动合影",
       "life.event2.title": "公共演讲优秀学生",
       "life.event2.desc":
         "表彰在公共演讲课程中表现突出的学生，他们展现了非凡的自信与表达能力。",
